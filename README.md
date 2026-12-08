@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm mehdirajaa76-coder 👋
 
-<!--
-**mehdirajaa76-coder/mehdirajaa76-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an independent creator documenting my learning and game-development journey.
 
-Here are some ideas to get you started:
+## 🚀 Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### PROJECT ECLIPSE
+
+An original Roblox game project in development, exploring a cyberpunk-inspired world with anime influences, open-world exploration, action gameplay, and story-driven experiences.
+
+The project vision includes multiple cities and locations, character abilities, quests, boss encounters, interactive NPCs, and atmospheric environments. These are development goals; individual features will be marked complete only after they have been implemented and tested.
+
+- **Platform:** Roblox
+- **Project status:** In development
+- **Project documentation:** [PROJECT ECLIPSE](projects/PROJECT-ECLIPSE/README.md)
+- **Development roadmap:** [Roadmap](projects/PROJECT-ECLIPSE/ROADMAP.md)
+- **Development log:** [Development log](projects/PROJECT-ECLIPSE/DEVELOPMENT_LOG.md)
+
+## 🧭 How I work
+
+- Build and improve the project in manageable steps.
+- Document design decisions and progress.
+- Test changes and fix issues before describing features as complete.
+- Keep project status and claims accurate.
+
+Thanks for visiting my profile!
