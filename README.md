@@ -15,6 +15,7 @@ The project vision includes multiple cities and locations, character abilities, 
 - **Development log:** [Development log](projects/PROJECT-ECLIPSE/DEVELOPMENT_LOG.md)
 - **Testing checklist:** [Testing checklist](projects/PROJECT-ECLIPSE/TESTING_CHECKLIST.md)
 - **Design and engineering docs:** [Project documentation index](projects/PROJECT-ECLIPSE/README.md)
+- **Luau starter kit:** [Reusable Roblox code examples and smoke tests](examples/roblox-luau-starter/README.md)
 - **Contribution guide:** [CONTRIBUTING.md](CONTRIBUTING.md)
 - **Security policy:** [SECURITY.md](SECURITY.md)
 - **Code of conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
@@ -29,6 +30,6 @@ The project vision includes multiple cities and locations, character abilities, 
 
 ## Repository contents
 
-This repository currently contains project documentation and planning resources. It does **not** contain the complete Roblox Studio game source code.
+This repository contains project documentation and a small, reusable Roblox Luau starter kit with utility modules and manual smoke tests. It does **not** contain the complete Roblox Studio game source code, and the example modules have not been installed into a published Roblox experience.
 
 Thanks for visiting!
