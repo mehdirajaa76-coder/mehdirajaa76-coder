@@ -36,6 +36,10 @@ These are goals, not claims that all systems are already implemented.
 
 - [Development roadmap](ROADMAP.md)
 - [Development log](DEVELOPMENT_LOG.md)
+- [Testing checklist](TESTING_CHECKLIST.md)
+- [Feature specification template](FEATURE_SPEC_TEMPLATE.md)
+- [Changelog](CHANGELOG.md)
+- [Contribution guidelines](../../CONTRIBUTING.md)
 
 ## Platform
 
