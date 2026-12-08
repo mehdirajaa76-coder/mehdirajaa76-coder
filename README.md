@@ -14,6 +14,10 @@ The project vision includes multiple cities and locations, character abilities, 
 - **Development roadmap:** [Roadmap](projects/PROJECT-ECLIPSE/ROADMAP.md)
 - **Development log:** [Development log](projects/PROJECT-ECLIPSE/DEVELOPMENT_LOG.md)
 - **Testing checklist:** [Testing checklist](projects/PROJECT-ECLIPSE/TESTING_CHECKLIST.md)
+- **Design and engineering docs:** [Project documentation index](projects/PROJECT-ECLIPSE/README.md)
+- **Contribution guide:** [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Security policy:** [SECURITY.md](SECURITY.md)
+- **Code of conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
 
 ## How I work
 
