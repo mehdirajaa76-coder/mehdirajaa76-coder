@@ -40,6 +40,14 @@ These are goals, not claims that all systems are already implemented.
 - [Feature specification template](FEATURE_SPEC_TEMPLATE.md)
 - [Changelog](CHANGELOG.md)
 - [Contribution guidelines](../../CONTRIBUTING.md)
+- [Design pillars](DESIGN_PILLARS.md)
+- [System architecture notes](SYSTEM_ARCHITECTURE.md)
+- [Combat design](COMBAT_DESIGN.md)
+- [NPC behavior plan](NPC_BEHAVIOR.md)
+- [Quest design guide](QUEST_DESIGN.md)
+- [World-building framework](WORLD_BUILDING.md)
+- [UI / UX guidelines](UI_UX_GUIDELINES.md)
+- [Performance guidelines](PERFORMANCE_GUIDELINES.md)
 
 ## Platform
 
