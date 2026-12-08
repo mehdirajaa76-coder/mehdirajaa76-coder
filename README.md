@@ -2,9 +2,7 @@
 
 I'm an independent creator documenting my learning and game-development journey.
 
-## 🚀 Featured project
-
-### PROJECT ECLIPSE
+## Featured project: PROJECT ECLIPSE
 
 An original Roblox game project in development, exploring a cyberpunk-inspired world with anime influences, open-world exploration, action gameplay, and story-driven experiences.
 
@@ -12,15 +10,21 @@ The project vision includes multiple cities and locations, character abilities, 
 
 - **Platform:** Roblox
 - **Project status:** In development
-- **Project documentation:** [PROJECT ECLIPSE](projects/PROJECT-ECLIPSE/README.md)
+- **Project overview:** [PROJECT ECLIPSE](projects/PROJECT-ECLIPSE/README.md)
 - **Development roadmap:** [Roadmap](projects/PROJECT-ECLIPSE/ROADMAP.md)
 - **Development log:** [Development log](projects/PROJECT-ECLIPSE/DEVELOPMENT_LOG.md)
+- **Testing checklist:** [Testing checklist](projects/PROJECT-ECLIPSE/TESTING_CHECKLIST.md)
 
-## 🧭 How I work
+## How I work
 
 - Build and improve the project in manageable steps.
 - Document design decisions and progress.
 - Test changes and fix issues before describing features as complete.
 - Keep project status and claims accurate.
+- Protect private information and credentials.
 
-Thanks for visiting my profile!
+## Repository contents
+
+This repository currently contains project documentation and planning resources. It does **not** contain the complete Roblox Studio game source code.
+
+Thanks for visiting!
