@@ -6,7 +6,7 @@
 
 PROJECT ECLIPSE is an original Roblox game project in development. Its creative direction combines a cyberpunk-inspired setting with anime influences, open-world exploration, action gameplay, and story-driven experiences.
 
-This repository documents the project's vision, planned systems, development priorities, and verified progress. It is a documentation repository, not the complete Roblox Studio game source.
+This repository documents the project's vision, planned systems, and verified progress. It also includes a small standalone Luau starter kit; it is not the complete Roblox Studio game source.
 
 ## Creative vision
 
@@ -48,6 +48,7 @@ These are goals, not claims that all systems are already implemented.
 - [World-building framework](WORLD_BUILDING.md)
 - [UI / UX guidelines](UI_UX_GUIDELINES.md)
 - [Performance guidelines](PERFORMANCE_GUIDELINES.md)
+- [Roblox Luau starter kit](../../examples/roblox-luau-starter/README.md)
 
 ## Platform
 
